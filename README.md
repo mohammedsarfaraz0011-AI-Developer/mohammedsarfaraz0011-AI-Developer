@@ -16,6 +16,5 @@
 
 # 📊 GitHub Stats:
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=mohammedsarfaraz0011-AI-Developer&theme=dark&hide_border=false)<br>
-![GitHub streak](https://streak-stats.demolab.com/?user=mohammedsarfaraz0011-AI-Developer&theme=dark&hide_border=false)<br>
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedsarfaraz0011-AI-Developer&theme=dark&hide_border=false&layout=compact)
+![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mohammedsarfaraz0011-AI-Developer&theme=github_dark) ![Languages by repository](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mohammedsarfaraz0011-AI-Developer&theme=github_dark)<br>
+![GitHub streak](https://streak-stats.demolab.com/?user=mohammedsarfaraz0011-AI-Developer&theme=dark&hide_border=false)

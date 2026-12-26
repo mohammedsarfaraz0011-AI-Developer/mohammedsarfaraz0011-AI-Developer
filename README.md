@@ -16,5 +16,5 @@
 
 # 📊 GitHub Stats:
 
-![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mohammedsarfaraz0011-AI-Developer&theme=github_dark) ![Languages by repository](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mohammedsarfaraz0011-AI-Developer&theme=github_dark)<br>
+![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mohammedsarfaraz0011-AI-Developer&theme=github_dark)<br>
 ![GitHub streak](https://streak-stats.demolab.com/?user=mohammedsarfaraz0011-AI-Developer&theme=dark&hide_border=false)
